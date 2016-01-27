@@ -1,4 +1,4 @@
-Schedule Backend:
+Schedule Web:
 
 Minggu 1 28 Jan-3 Feb
 
